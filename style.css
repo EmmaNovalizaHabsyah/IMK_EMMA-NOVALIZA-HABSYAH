@@ -1,0 +1,281 @@
+/* ==========================================================================
+   TEMA WARNA & FILOSOFI (Bahan Presentasi IMK)
+   - Hijau Tosca (#2ec4b6): Melambangkan Penyembuhan (Healing) & Ketenangan Jiwa.
+   - Pink Pastel (#ffcad4): Melambangkan Empati, Kehangatan, & Rasa Aman.
+   - Off-White (#f8f9fa): Menjaga Kontras Visual Tinggi Sesuai Standar WCAG.
+   ========================================================================== */
+
+:root {
+    --tosca-primary: #2ec4b6;
+    --tosca-hover: #219a8f;
+    --pink-primary: #ffb5a7;
+    --pink-light: #ffcad4;
+    --text-dark: #2d3748;
+    --bg-light: #f8f9fa;
+    
+    /* Gradasi Linear Estetis */
+    --gradasi-pink-tosca: linear-gradient(135deg, #ffcad4 0%, #b5e2fa 100%);
+    --gradasi-tombol: linear-gradient(135deg, #ffb5a7 0%, #2ec4b6 100%);
+}
+
+/* Base Body Styling */
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+.tracking-wide {
+    letter-spacing: 1.5px;
+}
+
+/* 1. Navbar Styling */
+.navbar {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--tosca-primary) !important;
+}
+
+.nav-link {
+    font-weight: 700;
+    color: #4a5568 !important;
+    transition: color 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+    color: var(--tosca-primary) !important;
+}
+
+/* 2. Hero Section & Headline Box */
+.hero-section {
+    padding: 100px 0;
+    background-color: var(--bg-light);
+}
+
+/* Kotak Headline Besar Sesuai Wireframe Kertas */
+.headline-box {
+    background: linear-gradient(135deg, rgba(255, 202, 212, 0.35) 0%, rgba(46, 196, 182, 0.15) 100%);
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+    backdrop-filter: blur(8px);
+}
+
+.fw-black {
+    font-weight: 900;
+    color: #1a202c;
+}
+
+/* Tombol Get Started Bergradasi */
+.btn-gradasi {
+    background: var(--gradasi-tombol);
+    border: none;
+    color: white;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.btn-gradasi:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(46, 196, 182, 0.3);
+    color: white;
+    opacity: 0.95;
+}
+
+/* 3. Our Services Cards (Neumorphism / Soft Shadow) */
+.card-service {
+    background: #ffffff;
+    border-radius: 20px !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
+    transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+    cursor: pointer;
+}
+
+.card-service:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(46, 196, 182, 0.1) !important;
+    border-color: rgba(46, 196, 182, 0.3) !important;
+}
+
+/* Ikon Profesional */
+.icon-box {
+    font-size: 3.5rem;
+    color: var(--tosca-primary);
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.card-service:hover .icon-box {
+    transform: scale(1.1);
+}
+
+/* 4. Feature Section / Konten Berdampingan */
+.bg-light-soft {
+    background-color: #f1f5f9;
+}
+
+.content-image-box {
+    border: 1px solid rgba(0, 0, 0, 0.06) !important;
+    background: #ffffff;
+    transition: transform 0.3s ease;
+}
+
+.card-hover-effect:hover .content-image-box {
+    transform: scale(1.02);
+}
+
+/* Tombol Outline Fitur */
+.btn-outline-tosca {
+    border: 2px solid var(--tosca-primary);
+    color: var(--tosca-primary);
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-outline-tosca:hover {
+    background-color: var(--tosca-primary);
+    color: white;
+}
+
+.btn-outline-pink {
+    border: 2px solid #ff9f89;
+    color: #ff9f89;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-outline-pink:hover {
+    background-color: #ff9f89;
+    color: white;
+}
+
+/* 5. About Us & Maps */
+.custom-divider {
+    height: 5px;
+    width: 60px;
+    background: var(--gradasi-tombol);
+    border-radius: 10px;
+}
+
+.map-box {
+    border: 4px solid white !important;
+    background: #e2e8f0;
+}
+
+/* 6. Contact Us Form */
+.custom-input {
+    border: 2px solid #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+    border-color: var(--tosca-primary);
+    box-shadow: 0 0 0 0.25rem rgba(46, 196, 182, 0.15);
+}
+
+/* Responsive Fixes */
+@media (max-width: 767.98px) {
+    .hero-section {
+        padding: 60px 0;
+    }
+    .display-3 {
+        font-size: 2.5rem;
+    }
+}
+/* ==========================================================================
+   EFEK INTERAKTIF NAVBAR (ACTIVE STATE)
+   ========================================================================== */
+
+/* Efek awal semua menu navigasi sebelum aktif (sedikit agak redup/soft) */
+.navbar-nav .nav-link {
+    color: #718096 !important; /* Warna abu-abu soft */
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* Efek saat menu HOVER (kursor mendekat) dan ACTIVE (halaman sedang dibuka) */
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #2ec4b6 !important; /* Berubah jadi Tosca terang */
+    transform: scale(1.05); /* Sedikit membesar secara halus */
+}
+
+/* Garis bawah interaktif khusus untuk menu yang sedang aktif */
+.navbar-nav .nav-link.active::after {
+    content: '';
+    position: absolute;
+    width: 60%;
+    height: 3px;
+    background: linear-gradient(90deg, #ffb5a7, #2ec4b6);
+    bottom: -2px;
+    left: 20%;
+    border-radius: 10px;
+}
+
+/* Efek Logo Interaktif */
+.navbar-brand img {
+    transition: all 0.4s ease;
+    filter: grayscale(20%) opacity(85%); /* Default: sedikit redup agar menyatu */
+}
+
+/* Logo akan menyala terang dan ditekankan shadow pink-tosca saat di-hover atau aktif */
+.navbar-brand:hover img,
+.navbar-brand.active img {
+    filter: grayscale(0%) opacity(100%); /* Menyala full */
+    transform: rotate(5deg) scale(1.1); /* Sedikit berputar estetik */
+    box-shadow: 0 0 12px rgba(46, 196, 182, 0.4);
+}
+/* ==========================================================================
+   KODE BARU: EFEK ACTIVE DINAMIS (TARUH DI PALING BAWAH FILE)
+   ========================================================================== */
+
+/* Warna teks menu biasa saat tidak aktif (abu-abu kalem) */
+.navbar-nav .nav-link {
+    color: #6c757d !important;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* Warna teks menu saat aktif terpicu scroll atau halaman dibuka (Tosca Terang) */
+.navbar-nav .nav-link.active {
+    color: #2ec4b6 !important;
+    font-weight: 800;
+}
+
+/* Garis bawah interaktif teks menu yang sedang aktif */
+.navbar-nav .nav-link.active::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #ffb5a7, #2ec4b6);
+    bottom: -5px;
+    left: 0;
+    border-radius: 5px;
+}
+
+/* --- EFEK LOGO INTERAKTIF KETIKA AKTIF DI ATAS --- */
+/* Keadaan awal logo di beranda */
+.logo-beranda img {
+    transition: all 0.4s ease;
+    border: 2px solid transparent;
+}
+
+/* Ketika class 'active' diberikan oleh JS saat layar di paling atas, LOGO AKAN MENYALA TERANG */
+.logo-beranda.active img {
+    box-shadow: 0 0 12px rgba(46, 196, 182, 0.6);
+    border: 2px solid #2ec4b6;
+    transform: scale(1.05);
+}
+
+.logo-beranda.active span {
+    color: #2ec4b6 !important;
+    font-weight: 800;
+}
